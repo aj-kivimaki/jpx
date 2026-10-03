@@ -33,8 +33,8 @@
   width: 45px;
   height: 45px;
   border-radius: 50%;
-  padding: 0.15rem 0.3rem 0.3rem 0.3rem;
-  background: #fff;
+  padding: 0.3rem 0.3rem 0.3rem 0.3rem;
+  background: rgb(34, 34, 34);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
